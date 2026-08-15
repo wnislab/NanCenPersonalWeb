@@ -16,7 +16,7 @@ window.SITE_CONTENT.team = {
       description: "Intelligent network control, hybrid LiFi/WiFi systems, and digital twins.",
       photo: "assets/images/team/peijun-hou.jpg",
       email: "peijun.hou@slu.edu",
-      website: "https://sites.google.com/view/peijunhou/home"
+      website: "https://wnislab.github.io/PeijunPersonalWeb/"
     },
     {
       name: "Yue Zhang",
@@ -24,7 +24,7 @@ window.SITE_CONTENT.team = {
       description: "Optical wireless communication and sensing, security, and UAV networking.",
       photo: "assets/images/team/yue-zhang.webp",
       email: "yue.zhang.5@slu.edu",
-      website: "https://www.yzn95.com/"
+      website: "https://wnislab.github.io/YueZhangPersonalWeb/"
     },
     {
       name: "Yi Wei",
@@ -32,7 +32,7 @@ window.SITE_CONTENT.team = {
       description: "Researcher in wireless networks and intelligent systems.",
       photo: "assets/images/team/yi-wei.jpg",
       email: "yi.wei.1@slu.edu",
-      website: ""
+      website: "https://wnislab.github.io/YiWeiPersonalWeb/"
     }
   ]
 };
